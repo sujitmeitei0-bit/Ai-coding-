@@ -1,0 +1,6 @@
+{
+  "name": "SheharMart",
+  "description": "Zero-inventory hyperlocal 10-minute quick-commerce marketplace connecting local city shops, customers, and operators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

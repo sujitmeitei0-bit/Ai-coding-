@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SheharMart</string>
+    <string name="nav_customer">Customer</string>
+    <string name="nav_vendor">Dukaan</string>
+    <string name="nav_operator">Operator</string>
+    <string name="search_placeholder">Search doodh, dawai, charger, fridge…</string>
+    <string name="deliver_to_label">Deliver to</string>
+    <string name="zero_commission_badge">0% Commission on Groceries</string>
+    <string name="late_night_badge">24x7 Night Mode (+₹30 fee)</string>
+    <string name="place_order_action">Place Order</string>
+    <string name="checkout_title">Bill Details</string>
+</resources>
